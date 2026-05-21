@@ -10,7 +10,7 @@ Personal portfolio website showcasing:
 
 ## Live Website
 
-https://cool-starship-629a9c.netlify.app/
+https://elegant-cobbler-6c6a25.netlify.app/
 
 ## Tech Stack
 
